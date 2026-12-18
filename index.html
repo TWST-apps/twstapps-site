@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TWST Apps</title>
+<meta name="description" content="TWST Apps makes Zero Card, a ballistics dope card and bullet path app for Android.">
+<link rel="icon" href="favicon.png">
+<style>
+  :root { --bg: #e9ebe3; --card: #fafaf6; --ink: #151922; --muted: #5b6058; --accent: #34523a; --line: #d3d6cc; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #14171a; --card: #1d2124; --ink: #f2f3ef; --muted: #a3a89f; --accent: #6f9a72; --line: #30353a; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 56px 20px 40px; }
+  .brand { font-size: 15px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 0 0 28px; }
+  .app { display: flex; gap: 20px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 22px; }
+  .app img { width: 96px; height: 96px; border-radius: 22px; flex: none; }
+  h1 { font-size: 30px; line-height: 1.15; margin: 0 0 6px; }
+  .app p { margin: 0; color: var(--muted); }
+  ul { margin: 18px 0 0; padding-left: 20px; }
+  li { margin: 6px 0; }
+  .soon { display: inline-block; margin-top: 18px; font-size: 14px; font-weight: 700; color: var(--accent); }
+  footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 15px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 8px 22px; }
+  a { color: var(--accent); font-weight: 600; }
+  @media (max-width: 480px) { .app { flex-direction: column; align-items: flex-start; } }
+</style>
+</head>
+<body>
+<main>
+  <p class="brand">TWST Apps</p>
+  <section class="app">
+    <img src="zero-card-icon.png" alt="Zero Card app icon">
+    <div>
+      <h1>Zero Card</h1>
+      <p>Your gun's dope card and bullet path, built from the gun, barrel, ammo and sight you actually run.</p>
+    </div>
+  </section>
+  <ul>
+    <li>Pick your platform and ammunition, then save it.</li>
+    <li>See where the bullet goes on an interactive chart, from muzzle to distance.</li>
+    <li>Keep a dope card for every setup, and save it as a picture for the range.</li>
+  </ul>
+  <span class="soon">Coming soon to Google Play</span>
+  <footer>
+    <a href="privacy/">Privacy policy</a>
+    <a href="mailto:twisty@twstapps.com">twisty@twstapps.com</a>
+    <span>© 2026 TWST Apps</span>
+  </footer>
+</main>
+</body>
+</html>
